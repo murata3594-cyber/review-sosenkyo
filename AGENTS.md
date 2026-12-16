@@ -36,3 +36,6 @@
 - build、依存物、キャッシュ、アーカイブ、生成物を探索目的で大量読込しない。
 
 軽量化前の詳細 `AGENTS.md` はGit blob `2bbbabba510b49aeb60ea5c44bae33eb2f7c158b` に保持されています。旧記述が必要な場合だけ `git show 2bbbabba510b49aeb60ea5c44bae33eb2f7c158b` で参照してください。
+
+## VCS R05.3（選択式）
+承認済み3D素材の撮影・検収が明示指定された場合だけ `tools/virtual_cinema_studio/ADAPTER_JA.md` と `VCS_ADAPTER.json` を参照する。既存の制作・権利・公開・課金・マージ条件を緩和しない。自動描画は禁止。

@@ -1,0 +1,13 @@
+{
+  "schema": "vcs-rollout-adapter/1",
+  "version": "R05.3",
+  "mode": "LOCAL_EXTERNAL_INSTALLATION",
+  "automatic_render": false,
+  "release_authorized": false,
+  "paid_generation_authorized": false,
+  "render_status": "HOLD_PENDING_PROJECT_APPROVAL_AND_GPU_ACCEPTANCE",
+  "engine_sha256": "a123eb9cdd785cd42288b62e169fb344cbbcd63e9acbf299c544fe361816cb42",
+  "gate_sha256": "2fa791b2c208c8ccf544d80d94d147be185de3c3179f48a0cb2545836739a81d",
+  "scope": "承認済み製品3D素材の検収のみ、実測の代用禁止",
+  "preserve_project_rules": true
+}
