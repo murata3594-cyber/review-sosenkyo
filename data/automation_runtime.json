@@ -10,22 +10,22 @@
   "status": "HOLD",
   "paused_reason": null,
   "heartbeat": {
-    "last_seen_at": "2026-12-27T23:44:20Z",
+    "last_seen_at": "2026-12-28T23:44:54Z",
     "source": "github_actions",
-    "run_url": "https://github.com/murata3594-cyber/review-sosenkyo/actions/runs/52189927984"
+    "run_url": "https://github.com/murata3594-cyber/review-sosenkyo/actions/runs/52410842221"
   },
   "stages": {
     "cycle_start": {
       "status": "skip",
-      "at": "2026-12-27T23:44:11Z",
+      "at": "2026-12-28T23:44:45Z",
       "detail": "scheduled comparison cycle started",
-      "run_url": "https://github.com/murata3594-cyber/review-sosenkyo/actions/runs/52189927984"
+      "run_url": "https://github.com/murata3594-cyber/review-sosenkyo/actions/runs/52410842221"
     },
     "cycle_end": {
       "status": "hold",
-      "at": "2026-12-27T23:44:20Z",
+      "at": "2026-12-28T23:44:54Z",
       "detail": "ANTHROPIC_API_KEY is not configured",
-      "run_url": "https://github.com/murata3594-cyber/review-sosenkyo/actions/runs/52189927984"
+      "run_url": "https://github.com/murata3594-cyber/review-sosenkyo/actions/runs/52410842221"
     }
   },
   "last_success_at": null,
@@ -42,6 +42,6 @@
     "post_publish_verified": 0,
     "holds": 1,
     "failures": 0,
-    "computed_at": "2026-12-27T23:44:20Z"
+    "computed_at": "2026-12-28T23:44:54Z"
   }
 }
