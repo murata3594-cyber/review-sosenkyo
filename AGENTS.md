@@ -36,3 +36,6 @@
 - build、依存物、キャッシュ、アーカイブ、生成物を探索目的で大量読込しない。
 
 軽量化前の詳細 `AGENTS.md` はGit blob `2bbbabba510b49aeb60ea5c44bae33eb2f7c158b` に保持されています。旧記述が必要な場合だけ `git show 2bbbabba510b49aeb60ea5c44bae33eb2f7c158b` で参照してください。
+
+## 顔出しなしチャンネルの収益化維持(2027-01-02)
+YouTube動画の企画、台本、編集、題・サムネ、公開前確認、月次点検では `docs/knowledge/YOUTUBE_FACELESS_MONETIZATION_PLAYBOOK_20270102.md` の該当節を必ず参照する(本人指示 2027-01-02)。動画を扱わない作業と、固定台本・承認済み案件には適用しない。
